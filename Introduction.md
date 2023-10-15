@@ -6,4 +6,5 @@ IE Bank Corp remains dedicated to delivering exceptional financial solutions cus
 
 One way of doing this is by deploying the app to an UAT (User Acceptance Testing) environment, so that they can test the application before releasing it to production.
 
+Here is a diagram of how the system works: 
 ![Logical Design](https://github.com/asaurasieu/ie-backend/assets/118003485/f2740b17-55c4-43a3-bfc5-f0e0838fbb03)
