@@ -53,6 +53,8 @@ Unit test structure:
     `# Ensure the account is removed from the list`
     `assert account_to_delete not in accounts`
 
+
+
 `def test_get_account():`
     `"""`
     `GIVEN a list of Accounts`
@@ -64,10 +66,12 @@ Unit test structure:
         `Account('John Doe', '€', 'Spain'),`
         `Account('Jane Smith', '$', 'USA'),`
         `Account('Alice Johnson', '¥', 'Japan')`
-    `]`
+   `]`
    
     `# Choose an account to retrieve`
     `account_number = accounts[1].account_number`
+
+
    
 `def get_account(account_number):`
     `# Retrieves an account from the list of accounts based on the account number.`
