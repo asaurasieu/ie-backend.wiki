@@ -27,66 +27,64 @@ Two python test / functional and unit
 
 Unit test structure: 
 
-`def test_delete_account():`
-    `"""`
-    `GIVEN a list of Accounts`
-    `WHEN an Account is deleted`
-    `THEN ensure the Account is removed from the list`
-    `"""`
-    `# Create a sample list of accounts`
-    `accounts = [`
-        `Account('John Doe', '€', 'Spain'),`
-        `Account('Jane Smith', '$', 'USA'),`
-        `Account('Alice Johnson', '¥', 'Japan')`
-    `]`
+def test_delete_account():
+    """
+    GIVEN a list of Accounts
+    WHEN an Account is deleted
+    THEN ensure the Account is removed from the list
+    """
+    # Create a sample list of accounts
+    accounts = [
+        Account('John Doe', '€', 'Spain'),
+        Account('Jane Smith', '$', 'USA'),
+        Account('Alice Johnson', '¥', 'Japan')
+    ]
    
-    `# Choose an account to delete`
-    `account_to_delete = accounts[1]`
+    # Choose an account to delete
+    account_to_delete = accounts[1]
    
-    `def delete_account(accounts):`
-        `accounts.remove(account_to_delete)`
+    def delete_account(accounts):
+        accounts.remove(account_to_delete)
 
 
-    `# Delete the account`
-    `delete_account(accounts)`
+    # Delete the account
+    delete_account(accounts)
    
-    `# Ensure the account is removed from the list`
-    `assert account_to_delete not in accounts`
+    # Ensure the account is removed from the list
+    assert account_to_delete not in accounts
+
+def test_get_account():
+    """
+    GIVEN a list of Accounts
+    WHEN an Account is retrieved by account number
+    THEN ensure the correct Account is returned
+    """
+    # Create a sample list of accounts
+    accounts = [
+        Account('John Doe', '€', 'Spain'),
+        Account('Jane Smith', '$', 'USA'),
+        Account('Alice Johnson', '¥', 'Japan')
+    ]
+   
+    # Choose an account to retrieve
+    account_number = accounts[1].account_number
+   
+    def get_account(account_number):
+    # Retrieves an account from the list of accounts based on the account number.
+    # Returns None if the account is not found.
+   
+        for account in accounts:
+            if account.account_number == account_number:
+                return account
+        return None
+   
+    # Retrieve the account
+    retrieved_account = get_account(account_number)
+   
+    # Ensure the correct account is returned
+    assert retrieved_account == accounts[1]
 
 
-
-`def test_get_account():`
-    `"""`
-    `GIVEN a list of Accounts`
-    `WHEN an Account is retrieved by account number`
-    `THEN ensure the correct Account is returned`
-    `"""`
-    `# Create a sample list of accounts`
-    `accounts = [`
-        `Account('John Doe', '€', 'Spain'),`
-        `Account('Jane Smith', '$', 'USA'),`
-        `Account('Alice Johnson', '¥', 'Japan')`
-   `]`
-   
-    `# Choose an account to retrieve`
-    `account_number = accounts[1].account_number`
-
-
-   
-`def get_account(account_number):`
-    `# Retrieves an account from the list of accounts based on the account number.`
-    `# Returns None if the account is not found.`
-   
-        `for account in accounts:`
-            `if account.account_number == account_number:`
-                `return account`
-        `return None`
-   
-    `# Retrieve the account`
-    `retrieved_account = get_account(account_number)`
-   
-    `# Ensure the correct account is returned`
-    `assert retrieved_account == accounts[1]`
 
 
 
