@@ -85,6 +85,7 @@ def test_get_account():
     assert retrieved_account == accounts[1]
 
 
+
 Functional test 
 
 <img width="434" alt="image" src="https://github.com/asaurasieu/ie-backend/assets/118003485/319f6a3c-f39c-4138-bbe7-96d086468de8">
