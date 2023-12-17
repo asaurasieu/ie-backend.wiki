@@ -27,7 +27,7 @@ Two python test / functional and unit
 
 Unit test structure: 
 
-# def test_delete_account():
+#### def test_delete_account():
     """
     GIVEN a list of Accounts
     WHEN an Account is deleted
@@ -53,7 +53,7 @@ Unit test structure:
     # Ensure the account is removed from the list
     assert account_to_delete not in accounts
 
-# def test_get_account():
+##### def test_get_account():
     """
     GIVEN a list of Accounts
     WHEN an Account is retrieved by account number
@@ -69,7 +69,7 @@ Unit test structure:
     # Choose an account to retrieve
     account_number = accounts[1].account_number
    
-   #  def get_account(account_number):
+   #### def get_account(account_number):
     # Retrieves an account from the list of accounts based on the account number.
     # Returns None if the account is not found.
    
